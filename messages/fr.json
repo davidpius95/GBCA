@@ -1,0 +1,200 @@
+{
+  "Metadata": {
+    "title": "GBCA GROUP | Holding d'investissement multisectoriel en Centrafrique",
+    "description": "GBCA GROUP (General Business in Central Africa Group) est une plateforme multisectorielle dédiée à l'investissement, à l'innovation et au développement durable en zone CEMAC."
+  },
+  "Nav": {
+    "home": "Accueil",
+    "sectors": "Nos Secteurs",
+    "governance": "Gouvernance",
+    "values": "Nos Valeurs",
+    "contact": "Contact",
+    "cta": "Nous contacter"
+  },
+  "Hero": {
+    "headline": "Bâtir l'avenir de la République Centrafricaine, transformer le potentiel en prospérité.",
+    "prefix": "General Business in Central Africa Group",
+    "subheadline": "Une plateforme multisectorielle dédiée à l'investissement, à l'innovation et au développement durable en zone CEMAC.",
+    "cta_primary": "Découvrir nos secteurs",
+    "cta_secondary": "Nous contacter",
+    "stat_sectors": "Secteurs",
+    "stat_cemac": "Pays CEMAC"
+  },
+  "Introduction": {
+    "title": "Qui sommes-nous",
+    "subtitle": "Le partenaire stratégique de référence en Afrique Centrale",
+    "description": "Le monde change, et l'Afrique Centrale est au cœur de cette mutation. GBCA GROUP (General Business in Central Africa Group) se dresse comme le partenaire stratégique de référence pour tous ceux qui croient au génie économique centrafricain. Nous ne nous contentons pas d'investir ; nous structurons les filières de demain, de la terre aux nouvelles technologies.",
+    "counters": {
+      "sectors": "Secteurs stratégiques",
+      "sectorsValue": "7",
+      "countries": "Pays CEMAC",
+      "countriesValue": "6",
+      "projects": "Projets réalisés",
+      "projectsValue": "100",
+      "experience": "Années d'expérience",
+      "experienceValue": "10"
+    }
+  },
+  "Sectors": {
+    "title": "Nos Pôles d'Activités",
+    "subtitle": "Une expertise multisectorielle au service du développement",
+    "learnMore": "En savoir plus",
+    "close": "Fermer",
+    "approach": "Notre Approche",
+    "expertise": "Expertise",
+    "vision": "Vision",
+    "items": {
+      "mines": {
+        "name": "Mines, Ressources Naturelles & Industrie Extractive",
+        "title": "Valoriser les trésors du sous-sol pour le développement national.",
+        "brief": "De l'exploration à la commercialisation, nous privilégions la transformation locale pour maximiser la valeur ajoutée nationale.",
+        "approach": "La République Centrafricaine possède l'un des sous-sols les plus riches du continent. GBCA GROUP intervient sur toute la chaîne de valeur, de l'exploration à la commercialisation, en privilégiant la transformation locale pour maximiser la valeur ajoutée nationale.",
+        "expertiseList": "Exploration minière, recherche géologique, exploitation responsable et négoce international de ressources précieuses.",
+        "visionText": "Passer d'une économie d'extraction à une économie de transformation industrielle."
+      },
+      "agriculture": {
+        "name": "Agriculture & Agro-industrie",
+        "title": "Nourrir la région, cultiver la croissance.",
+        "brief": "Exploitations modernes, techniques durables et unités de transformation agroalimentaire.",
+        "approach": "L'agriculture est le moteur de notre souveraineté. GBCA GROUP investit dans des exploitations modernes, intégrant des techniques de culture durable et des unités de transformation agroalimentaire.",
+        "expertiseList": "Production à grande échelle, mécanisation agricole, gestion des chaînes de froid et distribution de produits agro-pastoraux.",
+        "visionText": "Soutenir la sécurité alimentaire et valoriser le savoir-faire de nos terroirs."
+      },
+      "telecom": {
+        "name": "Télécommunications & Économie Numérique",
+        "title": "Connecter la Centrafrique au reste du monde.",
+        "brief": "Solutions technologiques et infrastructures pour réduire la fracture numérique.",
+        "approach": "Le numérique est le socle de la modernisation des services. Nous déployons des solutions technologiques et des infrastructures de connectivité pour réduire la fracture numérique.",
+        "expertiseList": "Distribution d'équipements technologiques, services numériques à valeur ajoutée, maintenance d'infrastructures de réseau et cybersécurité.",
+        "visionText": "Faire du numérique un levier de croissance inclusive pour tous."
+      },
+      "btp": {
+        "name": "BTP & Infrastructures de Développement",
+        "title": "Construire les fondations de la modernité.",
+        "brief": "Structuration urbaine et désenclavement du territoire.",
+        "approach": "Sans routes, sans ponts et sans bâtiments modernes, il n'y a pas de commerce fluide. GBCA GROUP participe activement à la structuration urbaine et au désenclavement du territoire.",
+        "expertiseList": "Travaux publics, construction de bâtiments civils et industriels, aménagement du territoire et gestion de grands projets d'ouvrages d'art.",
+        "visionText": "Poser les fondations physiques d'une économie moderne et connectée."
+      },
+      "logistics": {
+        "name": "Logistique, Transport & Mobilité",
+        "title": "Le trait d'union des flux commerciaux.",
+        "brief": "Mouvement sécurisé des biens et personnes, national et international.",
+        "approach": "Nous maîtrisons la complexité des flux en Afrique Centrale. Notre pôle logistique assure le mouvement sécurisé des biens et des personnes, tant au niveau national qu'international.",
+        "expertiseList": "Transport de marchandises, logistique portuaire et terrestre, agence de voyage et solutions de mobilité opérationnelle pour les entreprises.",
+        "visionText": "Fluidifier les échanges pour accélérer la croissance régionale."
+      },
+      "commerce": {
+        "name": "Commerce Général & Import-Export",
+        "title": "Votre passerelle vers les marchés mondiaux.",
+        "brief": "Hub de négoce entre la zone CEMAC et l'international.",
+        "approach": "GBCA GROUP est un hub de négoce polyvalent. Nous facilitons les échanges entre la zone CEMAC et l'international, garantissant un approvisionnement constant en produits stratégiques.",
+        "expertiseList": "Importation de biens d'équipement, exportation de produits locaux, négoce de matières premières et distribution de masse.",
+        "visionText": "Connecter les marchés locaux aux opportunités mondiales."
+      },
+      "energy": {
+        "name": "Énergies & Développement Durable",
+        "title": "Éclairer demain avec responsabilité.",
+        "brief": "Solutions énergétiques mixtes respectueuses de l'environnement.",
+        "approach": "Nous explorons les solutions énergétiques mixtes pour soutenir l'industrialisation. Notre vision intègre systématiquement le respect de l'environnement et la préservation de la biodiversité.",
+        "expertiseList": "Énergies renouvelables, solutions hybrides, audit énergétique et conseil en développement durable.",
+        "visionText": "Concilier industrialisation et préservation de notre patrimoine naturel."
+      }
+    }
+  },
+  "Governance": {
+    "title": "Gouvernance & Capital Humain",
+    "subtitle": "Un leadership visionnaire au service de l'excellence",
+    "philosophy": "Plus qu'une société, nous sommes une holding opérationnelle agile. Chaque département est géré avec une autonomie décisionnelle qui permet une réactivité maximale face aux opportunités de marché, tout en respectant les standards de conformité de l'OHADA.",
+    "philosophyTitle": "Notre Philosophie de Gestion",
+    "team": {
+      "member1": {
+        "name": "Check HAMODI",
+        "role": "Fondateur",
+        "description": "Visionnaire et bâtisseur, Check HAMODI a posé les fondations de GBCA GROUP avec la conviction que l'Afrique Centrale mérite des champions économiques à la hauteur de son potentiel."
+      },
+      "member2": {
+        "name": "Fadil HAMODI",
+        "role": "Directeur Général",
+        "description": "Stratège et visionnaire, Fadil HAMODI pilote la croissance du groupe avec une approche alliant ambition internationale et ancrage local."
+      },
+      "member3": {
+        "name": "Sophie DEFIOBONA",
+        "role": "Pilier Opérationnel",
+        "description": "Banquière de formation, Sophie Defiobona est la garante de la rigueur de gestion et de l'excellence opérationnelle du groupe."
+      }
+    }
+  },
+  "Values": {
+    "title": "Pourquoi choisir GBCA GROUP ?",
+    "subtitle": "Notre proposition de valeur",
+    "pillars": {
+      "expertise": {
+        "title": "Une Expertise Terrain Unique",
+        "description": "Une connaissance intime du marché centrafricain et de ses spécificités."
+      },
+      "versatility": {
+        "title": "Une Polyvalence Stratégique",
+        "description": "Un interlocuteur unique pour des projets multisectoriels complexes."
+      },
+      "partnership": {
+        "title": "Un Hub de Partenariat",
+        "description": "Capacité à fédérer des investisseurs privés, des institutions publiques et des agences de développement."
+      },
+      "ethics": {
+        "title": "Éthique & Intégrité",
+        "description": "Une gouvernance transparente alignée sur les meilleurs standards internationaux."
+      }
+    }
+  },
+  "Contact": {
+    "title": "Espace Partenaires & Contact",
+    "subtitle": "Ensemble, créons de la valeur",
+    "cta": "Nous sommes ouverts aux joint-ventures, aux partenariats public-privé (PPP) et aux investissements directs étrangers (IDE). Ensemble, créons de la valeur.",
+    "info": {
+      "headquarters": "Siège Social",
+      "headquartersAddress": "Bangui, République Centrafricaine",
+      "regional": "Bureaux Régionaux",
+      "regionalAddress": "Zone CEMAC",
+      "email": "contact@gbcagroup.com",
+      "phone": "+236 XX XX XX XX"
+    },
+    "form": {
+      "name": "Nom complet",
+      "email": "Adresse email",
+      "phone": "Téléphone",
+      "company": "Entreprise / Organisation",
+      "subject": "Objet de votre demande",
+      "message": "Votre message",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "success": "Votre message a été envoyé avec succès. Nous vous répondrons dans les plus brefs délais.",
+      "error": "Une erreur est survenue. Veuillez réessayer.",
+      "subjects": {
+        "investment": "Investissement",
+        "supplier": "Fournisseur",
+        "recruitment": "Recrutement",
+        "other": "Autre"
+      },
+      "validation": {
+        "nameRequired": "Le nom est requis",
+        "emailRequired": "L'email est requis",
+        "emailInvalid": "Email invalide",
+        "subjectRequired": "Veuillez sélectionner un objet",
+        "messageRequired": "Le message est requis",
+        "messageMin": "Le message doit contenir au moins 10 caractères"
+      }
+    }
+  },
+  "Footer": {
+    "description": "Plateforme multisectorielle dédiée à l'investissement, à l'innovation et au développement durable en zone CEMAC.",
+    "sectors": "Nos Secteurs",
+    "company": "L'Entreprise",
+    "legal": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "sitemap": "Plan du site",
+    "ohada": "Conforme aux standards OHADA",
+    "copyright": "© 2026 GBCA GROUP. Tous droits réservés.",
+    "navigation": "Navigation"
+  }
+}

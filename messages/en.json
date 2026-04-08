@@ -1,0 +1,200 @@
+{
+  "Metadata": {
+    "title": "GBCA GROUP | Multisectoral Investment Holding in Central Africa",
+    "description": "GBCA GROUP (General Business in Central Africa Group) is a multisectoral platform dedicated to investment, innovation and sustainable development in the CEMAC zone."
+  },
+  "Nav": {
+    "home": "Home",
+    "sectors": "Our Sectors",
+    "governance": "Governance",
+    "values": "Our Values",
+    "contact": "Contact",
+    "cta": "Contact us"
+  },
+  "Hero": {
+    "headline": "Building the future of the Central African Republic, transforming potential into prosperity.",
+    "prefix": "General Business in Central Africa Group",
+    "subheadline": "A multisectoral platform dedicated to investment, innovation and sustainable development in the CEMAC zone.",
+    "cta_primary": "Discover our sectors",
+    "cta_secondary": "Contact us",
+    "stat_sectors": "Sectors",
+    "stat_cemac": "CEMAC Countries"
+  },
+  "Introduction": {
+    "title": "Who we are",
+    "subtitle": "The strategic partner of reference in Central Africa",
+    "description": "The world is changing, and Central Africa is at the heart of this transformation. GBCA GROUP (General Business in Central Africa Group) stands as the strategic partner of reference for all those who believe in Central African economic genius. We don't just invest; we structure tomorrow's industries, from the ground up to new technologies.",
+    "counters": {
+      "sectors": "Strategic sectors",
+      "sectorsValue": "7",
+      "countries": "CEMAC countries",
+      "countriesValue": "6",
+      "projects": "Projects completed",
+      "projectsValue": "100",
+      "experience": "Years of experience",
+      "experienceValue": "10"
+    }
+  },
+  "Sectors": {
+    "title": "Our Business Sectors",
+    "subtitle": "Multisectoral expertise serving development",
+    "learnMore": "Learn more",
+    "close": "Close",
+    "approach": "Our Approach",
+    "expertise": "Expertise",
+    "vision": "Vision",
+    "items": {
+      "mines": {
+        "name": "Mining, Natural Resources & Extractive Industry",
+        "title": "Valorizing underground treasures for national development.",
+        "brief": "From exploration to commercialization, we prioritize local transformation to maximize national added value.",
+        "approach": "The Central African Republic possesses one of the richest subsoils on the continent. GBCA GROUP operates across the entire value chain, from exploration to commercialization, prioritizing local transformation to maximize national added value.",
+        "expertiseList": "Mining exploration, geological research, responsible exploitation and international trading of precious resources.",
+        "visionText": "Moving from an extraction economy to an industrial transformation economy."
+      },
+      "agriculture": {
+        "name": "Agriculture & Agro-industry",
+        "title": "Feeding the region, cultivating growth.",
+        "brief": "Modern farms, sustainable techniques and agro-food processing units.",
+        "approach": "Agriculture is the engine of our sovereignty. GBCA GROUP invests in modern farms, integrating sustainable cultivation techniques and agro-food processing units.",
+        "expertiseList": "Large-scale production, agricultural mechanization, cold chain management and distribution of agro-pastoral products.",
+        "visionText": "Supporting food security and enhancing the know-how of our territories."
+      },
+      "telecom": {
+        "name": "Telecommunications & Digital Economy",
+        "title": "Connecting Central Africa to the rest of the world.",
+        "brief": "Technological solutions and infrastructure to bridge the digital divide.",
+        "approach": "Digital technology is the foundation for modernizing services. We deploy technological solutions and connectivity infrastructure to bridge the digital divide.",
+        "expertiseList": "Distribution of technological equipment, value-added digital services, network infrastructure maintenance and cybersecurity.",
+        "visionText": "Making digital technology a lever for inclusive growth for all."
+      },
+      "btp": {
+        "name": "Construction & Development Infrastructure",
+        "title": "Building the foundations of modernity.",
+        "brief": "Urban structuring and territorial development.",
+        "approach": "Without roads, bridges and modern buildings, there is no fluid commerce. GBCA GROUP actively participates in urban structuring and territorial development.",
+        "expertiseList": "Public works, construction of civil and industrial buildings, territorial planning and management of major infrastructure projects.",
+        "visionText": "Laying the physical foundations of a modern, connected economy."
+      },
+      "logistics": {
+        "name": "Logistics, Transport & Mobility",
+        "title": "The link between commercial flows.",
+        "brief": "Secure movement of goods and people, nationally and internationally.",
+        "approach": "We master the complexity of flows in Central Africa. Our logistics division ensures the secure movement of goods and people, both nationally and internationally.",
+        "expertiseList": "Freight transport, port and land logistics, travel agency and operational mobility solutions for businesses.",
+        "visionText": "Streamlining trade to accelerate regional growth."
+      },
+      "commerce": {
+        "name": "General Trade & Import-Export",
+        "title": "Your gateway to global markets.",
+        "brief": "A trading hub between the CEMAC zone and the international market.",
+        "approach": "GBCA GROUP is a versatile trading hub. We facilitate trade between the CEMAC zone and the international market, ensuring a constant supply of strategic products.",
+        "expertiseList": "Import of capital goods, export of local products, raw materials trading and mass distribution.",
+        "visionText": "Connecting local markets to global opportunities."
+      },
+      "energy": {
+        "name": "Energy & Sustainable Development",
+        "title": "Lighting tomorrow with responsibility.",
+        "brief": "Mixed energy solutions respectful of the environment.",
+        "approach": "We explore mixed energy solutions to support industrialization. Our vision systematically integrates respect for the environment and the preservation of biodiversity.",
+        "expertiseList": "Renewable energy, hybrid solutions, energy auditing and sustainable development consulting.",
+        "visionText": "Reconciling industrialization with the preservation of our natural heritage."
+      }
+    }
+  },
+  "Governance": {
+    "title": "Governance & Human Capital",
+    "subtitle": "Visionary leadership serving excellence",
+    "philosophy": "More than a company, we are an agile operational holding. Each department is managed with decisional autonomy that allows maximum responsiveness to market opportunities, while respecting OHADA compliance standards.",
+    "philosophyTitle": "Our Management Philosophy",
+    "team": {
+      "member1": {
+        "name": "Check HAMODI",
+        "role": "Founder",
+        "description": "Visionary and builder, Check HAMODI laid the foundations of GBCA GROUP with the conviction that Central Africa deserves economic champions worthy of its potential."
+      },
+      "member2": {
+        "name": "Fadil HAMODI",
+        "role": "Chief Executive Officer",
+        "description": "Strategist and visionary, Fadil HAMODI drives the group's growth with an approach combining international ambition and local roots."
+      },
+      "member3": {
+        "name": "Sophie DEFIOBONA",
+        "role": "Operational Pillar",
+        "description": "A banker by training, Sophie Defiobona is the guarantor of management rigor and the group's operational excellence."
+      }
+    }
+  },
+  "Values": {
+    "title": "Why choose GBCA GROUP?",
+    "subtitle": "Our value proposition",
+    "pillars": {
+      "expertise": {
+        "title": "Unique Field Expertise",
+        "description": "An intimate knowledge of the Central African market and its specificities."
+      },
+      "versatility": {
+        "title": "Strategic Versatility",
+        "description": "A single point of contact for complex multisectoral projects."
+      },
+      "partnership": {
+        "title": "Partnership Hub",
+        "description": "Ability to bring together private investors, public institutions and development agencies."
+      },
+      "ethics": {
+        "title": "Ethics & Integrity",
+        "description": "Transparent governance aligned with the best international standards."
+      }
+    }
+  },
+  "Contact": {
+    "title": "Partners & Contact",
+    "subtitle": "Together, let's create value",
+    "cta": "We are open to joint ventures, public-private partnerships (PPP) and foreign direct investment (FDI). Together, let's create value.",
+    "info": {
+      "headquarters": "Headquarters",
+      "headquartersAddress": "Bangui, Central African Republic",
+      "regional": "Regional Offices",
+      "regionalAddress": "CEMAC Zone",
+      "email": "contact@gbcagroup.com",
+      "phone": "+236 XX XX XX XX"
+    },
+    "form": {
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone",
+      "company": "Company / Organization",
+      "subject": "Subject of your inquiry",
+      "message": "Your message",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "success": "Your message has been sent successfully. We will respond as soon as possible.",
+      "error": "An error occurred. Please try again.",
+      "subjects": {
+        "investment": "Investment",
+        "supplier": "Supplier",
+        "recruitment": "Recruitment",
+        "other": "Other"
+      },
+      "validation": {
+        "nameRequired": "Name is required",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Invalid email",
+        "subjectRequired": "Please select a subject",
+        "messageRequired": "Message is required",
+        "messageMin": "Message must be at least 10 characters"
+      }
+    }
+  },
+  "Footer": {
+    "description": "Multisectoral platform dedicated to investment, innovation and sustainable development in the CEMAC zone.",
+    "sectors": "Our Sectors",
+    "company": "The Company",
+    "legal": "Legal notice",
+    "privacy": "Privacy policy",
+    "sitemap": "Sitemap",
+    "ohada": "OHADA standards compliant",
+    "copyright": "© 2026 GBCA GROUP. All rights reserved.",
+    "navigation": "Navigation"
+  }
+}
